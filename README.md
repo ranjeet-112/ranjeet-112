@@ -1,32 +1,23 @@
-# 👋 Hi, I'm Ranjeet Kumar Singh
-
-<h3>🚀 Azure DevOps Engineer | Cloud Infrastructure | Platform Engineering | Kubernetes | Terraform</h3>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=ranjeet-112&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/ranjeet-112?label=Followers&style=flat" alt="GitHub Followers" />
+<h1 align="center">Ranjeet Kumar Singh</h1>
+<h3 align="center">Azure DevOps & Cloud Infrastructure Engineer</h3>
+<p align="center"><strong>Platform Engineering · Infrastructure as Code · Kubernetes · GitOps · DevSecOps</strong></p><p align="center">
+  <a href="https://www.linkedin.com/in/ranjeet-singh-42508b158/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://github.com/ranjeet-112?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/></a>
 </p>
-
-### ☁️ Building Scalable • Secure • Automated Cloud Infrastructure
-
----
-
-## 👨‍💻 About Me
-
-* 💼 **7 years of IT experience**, including **5 years and 5 months in Azure Cloud & DevOps**.
-* ☁️ Specialized in **Azure Cloud Infrastructure, DevOps & Platform Engineering**.
-* 🏗️ Experienced in **Terraform, Bicep, ARM Templates and reusable IaC modules**.
-* ☸️ Working with **AKS, Kubernetes, Docker, Helm & Argo CD**.
-* 🔄 CI/CD automation using **Azure DevOps, GitHub Actions & Harness**.
-* 🔐 DevSecOps using **SonarQube, Trivy, Aqua Security, Checkov & tfsec**.
-* 📊 Monitoring with **Azure Monitor, Log Analytics, Application Insights, Prometheus & Grafana**.
-* 🔑 Cloud security, identity, networking, governance and cost optimization.
-* 🧠 Exploring **MLOps, AI agents and AI-assisted DevOps automation**.
-
----
-
-## 🛠️ Core DevOps & Cloud Skills
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=ranjeet-112&label=Profile%20Views&color=0078d4&style=flat" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/ranjeet-112?label=Followers&style=flat" alt="GitHub followers"/>
+</p>👨‍💻 Professional Overview
+Azure DevOps & Cloud Infrastructure Engineer with 10+ years of IT experience, including 6.5 years in Azure Cloud, DevOps and Platform Engineering, as described in my professional resume. My focus is on building secure, scalable and repeatable cloud environments, automating software delivery and supporting reliable production operations.
+- Cloud engineering: Azure infrastructure, hub-and-spoke networking, identity, governance and cost optimization; additional AWS integrations.
+- Infrastructure automation: Terraform, Bicep, ARM Templates, Ansible and reusable multi-environment configurations.
+- Application delivery: Azure DevOps, GitHub Actions, Jenkins, Harness, AKS, Helm and Argo CD.
+- Secure delivery: DevSecOps controls, workload identity federation, vulnerability scanning and policy enforcement.
+- Operational reliability: Observability, production troubleshooting, RCA, incident management and disaster recovery.
+- Continuous learning: MLOps, AIOps, Agentic AI and LLM-assisted engineering.
+🧭 Portfolio Navigation
+Technical Expertise · Engineering Projects · Professional Experience · Certifications · AI & MLOps
+🛠️ Core DevOps & Cloud Skills
 <table>
 <tr>
 <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" width="50" height="50" alt="Azure"/><br/><b>Azure</b></td>
@@ -55,285 +46,134 @@
 <td align="center" width="100"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redhat/redhat-original.svg" width="50" height="50" alt="Red Hat"/><br/><b>Red Hat</b></td>
 <td align="center" width="100"><img src="https://raw.githubusercontent.com/Azure/bicep/main/src/vscode-bicep/images/bicep-logo.png" width="50" height="50" alt="Bicep"/><br/><b>Bicep</b></td>
 </tr>
-</table>
-
----
-
-## ☁️ Cloud Platforms
-
-![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-
-### Azure
-
-`VNet` `Subnets` `NSG` `Route Tables` `VNet Peering` `Private Endpoints` `Load Balancer` `Application Gateway` `WAF` `Front Door` `VM` `VMSS` `Functions` `App Service` `Storage Accounts` `Azure SQL` `AKS` `ACR` `Bastion` `Recovery Services Vault` `Key Vault` `Entra ID` `RBAC` `Managed Identity` `Azure Policy` `Defender for Cloud` `Azure Monitor` `Log Analytics` `Application Insights`
-
-### AWS — Additional skills and integrations
-
-`VPC` `EC2` `S3` `IAM` `EKS` `ALB` `Lambda` `CloudWatch` `KMS` `VPC Peering` `VPC Flow Logs` `Cross-account IAM roles` `S3 bucket policies`
-
----
-
-## 🏗️ Infrastructure as Code
-
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge)
-![ARM Templates](https://img.shields.io/badge/ARM%20Templates-0078D4?style=for-the-badge)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-
-* Terraform reusable modules, Azure Blob Storage remote state and workspaces
-* Bicep and ARM Templates
-* Ansible
-* Environment-specific configurations and infrastructure standardization
-* Multi-environment provisioning and configuration drift management
-
----
-
-## 🔄 CI/CD & DevOps
-
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Harness](https://img.shields.io/badge/Harness-00ADE4?style=for-the-badge&logo=harness&logoColor=white)
-
-* Azure DevOps YAML pipelines, GitHub Actions and Harness
-* Multi-stage build, testing, security scanning and release approvals
-* Artifact management, deployment automation and rollback
-* Git branching strategies, pull requests and controlled changes
-
----
-
-## ☸️ Containers, Kubernetes & GitOps
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
-
-* Docker, Kubernetes, AKS and ACR; familiarity with EKS
-* Helm charts and Argo CD GitOps, auto-sync and self-healing
-* Azure CNI, AGIC, network policies and Kubernetes RBAC
-* HPA, Cluster Autoscaler and multiple node pools
-* Deployments, services, ConfigMaps, Secrets and PVCs
-* Blue-Green and Canary releases
-
----
-
-## 🔐 DevSecOps & Cloud Security
-
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge)
-![Aqua Security](https://img.shields.io/badge/Aqua%20Security-0078D4?style=for-the-badge)
-![Checkov](https://img.shields.io/badge/Checkov-512BD4?style=for-the-badge)
-![tfsec](https://img.shields.io/badge/tfsec-844FBA?style=for-the-badge)
-
-| Area | Technologies |
-|---|---|
-| Code & dependency security | SonarQube, SAST, SCA |
-| Container security | Trivy, Aqua Security runtime protection |
-| IaC security | Checkov, tfsec |
-| Identity | Entra ID, Azure RBAC, Managed Identity |
-| Secrets | Key Vault |
-| Network security | NSG, WAF, Private Endpoints |
-| Governance | Azure Policy, Defender for Cloud |
-| Data protection | Encryption at rest and in transit, AWS KMS |
-
----
-
-## 📊 Monitoring & Observability
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0078D4?style=for-the-badge)
-![CloudWatch](https://img.shields.io/badge/CloudWatch-FF9900?style=for-the-badge)
-
-* Azure Monitor, Log Analytics, Application Insights
-* Prometheus, Grafana and CloudWatch
-* Centralized logging, dashboards, alerts and resource utilization
-* Production support, incident management, RCA and SLA management
-
----
-
-## 💻 Scripting & Automation
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-* Python, Bash, Linux (RHEL), Git and GitHub
-* Automation scripts, cron jobs, performance tuning
-* Infrastructure automation and troubleshooting
-
----
-
-## 🌐 Cloud Networking
-
-
-| Area | Technologies |
-|---|---|
-| Azure | VNet, subnets, NSG, route tables, peering, Private Endpoints |
-| Traffic | Load Balancer, Application Gateway, WAF |
-| Kubernetes | Azure CNI, AGIC, Network Policies |
-| AWS | VPC, VPC peering |
-| Traditional networking | LAN/WAN, routing, switching, VLAN, TCP/IP, DNS, DHCP, VPN, firewalls |
-
----
-
-## 💰 Cloud Governance & Cost Optimization
-
-
-* Azure Policy, resource tagging and Azure Cost Management
-* Right-sizing, resource utilization reviews and Kubernetes autoscaling
-* Least-privilege access and infrastructure standardization
-
----
-
-## 🏆 Key Achievements & Impact
-
-
-| Achievement | Reported impact |
-|---|---|
-| Azure infrastructure optimization | 20% cost reduction |
-| CI/CD automation | 15+ pipelines |
-| Deployment speed | 35% improvement |
-| Manual release effort | 50% reduction |
-| Microservices deployment | 8+ services |
-| Infrastructure consistency | 30% improvement |
-| Application reliability | 99.9% uptime SLA supported |
-
----
-
-## 🚀 Featured Project
-
-
-### ☁️ Cloud-Native Application Deployment on Azure
-
-**Azure | AKS | Docker | ACR | Helm | Argo CD | Azure DevOps | Terraform**
-
-* 🏗️ Reusable Terraform modules and remote state
-* 🐳 Docker images and Azure Container Registry
-* 🔄 CI/CD with integrated security scanning
-* ☸️ AKS deployments using Helm and Argo CD
-* 🌐 Application Gateway Ingress Controller and autoscaling
-* 📊 Azure Monitor, Prometheus and Grafana
-
-Representative architecture based on my technical focus.
-
-[Explore my GitHub repositories](https://github.com/ranjeet-112?tab=repositories)
-
----
-
-## 💼 Professional Experience
-
-
-### 🏢 NCC Limited — DevOps Engineer
-**March 2023 – July 2026**
-
-* Automated enterprise Azure infrastructure with Terraform modules and remote state.
-* Managed production AKS, autoscaling, Azure CNI and network policies.
-* Built Azure DevOps and Harness CI/CD pipelines and deployed microservices with Helm and Argo CD.
-* Integrated DevSecOps, Azure governance and secure AWS integrations.
-* Implemented observability and supported production reliability.
-
-### 🏢 Volantis Ventures — Azure Cloud Engineer
-**December 2020 – January 2023**
-
-* Provisioned Azure infrastructure using Terraform, Bicep and ARM Templates.
-* Managed Azure networking, identity, Key Vault, compute, storage and PaaS services.
-* Implemented Azure Monitor, Log Analytics, Application Insights and Azure Policy.
-* Supported troubleshooting, RCA and cloud cost optimization.
-
-### 🏢 Reliable Industries — Network Engineer
-**June 2017 – January 2019**
-
-* Maintained LAN/WAN infrastructure, routers, switches and firewalls.
-* Configured VLANs, routing, switching and network security.
-* Troubleshot TCP/IP, DNS, DHCP and VPN issues.
-* Supported network monitoring, incident resolution and documentation.
-
----
-
-## 🎓 Certifications
-
-![AZ--104](https://img.shields.io/badge/AZ--104-0078D4?style=for-the-badge)
-![AZ--900](https://img.shields.io/badge/AZ--900-0078D4?style=for-the-badge)
-![AI--103](https://img.shields.io/badge/AI--103-0078D4?style=for-the-badge)
-![RHCSA](https://img.shields.io/badge/RHCSA-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-
-| Certification | Organization |
-|---|---|
-| AZ-104 — Azure Administrator Associate | Microsoft |
-| AZ-900 — Azure Fundamentals | Microsoft |
-| AI-103 — Azure AI Apps and Agents Developer Associate | Microsoft |
-| RHCSA — Red Hat Certified System Administrator | Red Hat |
-
-## 🎓 Education
-
-* Bachelor of Commerce — Vinoba Bhave University, 2014
-* Hardware & Networking — Jetking Institute, 2015
-
----
-
-## 🤖 AI & MLOps
-
-![Azure Machine Learning](https://img.shields.io/badge/Azure%20Machine%20Learning-0078D4?style=for-the-badge)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-
-### Areas of Familiarity & Exploration
-
-* MLOps pipelines, Docker-based model packaging and Kubernetes model deployment
-* Azure Machine Learning, MLflow, model monitoring and GPU workloads
-* LLM applications, AI agents and GitOps-based model releases
-* AI-assisted infrastructure automation, troubleshooting and documentation
-
----
-
-## 🖥️ Operating Systems
-
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white)
-![Red Hat](https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white)
-
-
-
----
-
-## 🧠 Currently Exploring
-
-
-```text
-Azure / Terraform   ████████████████████  Core focus
-Kubernetes / CI/CD  ████████████████████  Core focus
-GitOps / DevSecOps  ████████████████████  Core focus
-Observability       ████████████████████  Core focus
-AWS                 ████████████░░░░░░░░  Additional focus
-MLOps / Agentic AI  ████████░░░░░░░░░░░░  Exploring
+</table><p align="center">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/Azure%20CLI-0078D4?style=for-the-badge" alt="Azure CLI" />
+  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
+</p>🧩 Technical Expertise
+Engineering domain	Technologies & practices
+Azure Cloud	VMs, VMSS, App Service, Functions, Azure SQL, Storage, ACR, AKS, Bastion, Recovery Services Vault
+Cloud Networking	VNets, Subnets, NSGs, UDRs, VNet Peering, Private Endpoints, Private DNS, Front Door, Application Gateway, WAF, Load Balancer
+AWS	VPC, EC2, S3, IAM, EKS, ALB, Lambda, CloudWatch, KMS, cross-account IAM
+Infrastructure as Code	Terraform, AzureRM provider, reusable modules, Azure Blob remote backend, state locking, tfvars, workspaces, Bicep, ARM Templates, Ansible
+CI/CD	Azure DevOps, Azure Pipelines, Azure Repos, GitHub Actions, Jenkins, Harness, Azure Artifacts, reusable YAML, variable groups, service connections, self-hosted agents, approval gates
+Containers & GitOps	Docker, AKS, EKS, Helm, Argo CD, AGIC, Azure CNI, HPA, Cluster Autoscaler, node pools, probes, Kubernetes RBAC, Network Policies
+Release Engineering	Git branching, pull requests, branch protection, code reviews, blue-green and canary releases, rollback
+DevSecOps	SonarQube, Trivy, Aqua Security, Checkov, tfsec, SAST, SCA, SBOM, secret scanning, container and IaC scanning
+Identity & Governance	Microsoft Entra ID, Azure RBAC, Managed Identity, Workload Identity Federation (OIDC), Key Vault, Azure Policy, Defender for Cloud
+Observability & SRE	Prometheus, Grafana, Azure Monitor, Log Analytics, Application Insights, CloudWatch, alerting, RCA, SLA, on-call support, backup and DR
+Automation & Linux	PowerShell, Azure CLI, Python, Bash, RHEL, shell scripting, cron jobs, performance tuning
+Platform Engineering	Reusable infrastructure modules, standardized pipeline templates, self-service automation, multi-environment delivery
+
+
+🚀 Engineering Projects
+The following are representative engineering designs based on my professional focus, not claims that every component is published as a public repository.
+01 — Azure Cloud-Native Application Delivery
+Terraform · AKS · ACR · Azure DevOps · Helm · Argo CD · AGIC
+```mermaid
+flowchart TD
+    Dev[Developer] --> Git[GitHub or Azure Repos]
+    Git --> CI[CI pipeline]
+    CI --> Test[Build and automated tests]
+    Test --> Scan[Code and image security checks]
+    Scan --> ACR[Azure Container Registry]
+    Scan --> Config[Approved GitOps configuration update]
+    Config --> Argo[Argo CD]
+    Argo --> AKS[Azure Kubernetes Service]
+    ACR -->|Image pull| AKS
+    IaC[Terraform or Bicep] --> AKS
+    IaC --> ACR
+    Gateway[Application Gateway] --> AKS
+    KV[Key Vault and managed identity] -.-> AKS
+    AKS --> Obs[Azure Monitor / Prometheus / Grafana]
 ```
-*Illustrative focus areas, not measured proficiency scores.*
+- Reusable infrastructure modules and remote state; standardized environments.
+- Container image build and security validation before release.
+- GitOps reconciliation, controlled rollbacks and autoscaling.
+- Monitoring, alerting and production diagnostics.
+02 — Secure Azure Hub-and-Spoke Infrastructure
+Azure Networking · Terraform · Bicep · Private Link · IAM
+```mermaid
+flowchart LR
+    OnPrem[On-premises network] --- VPN[VPN Gateway]
+    subgraph Hub[Hub VNet]
+      VPN
+      Bastion[Azure Bastion]
+    end
+    Hub <-->|VNet peering| Dev[Development spoke]
+    Hub <-->|VNet peering| Prod[Production spoke]
+    Prod --> PE[Private Endpoint]
+    PE --> PaaS[Azure PaaS service]
+    DNS[Private DNS Zone] -.-> Prod
+    Policy[Azure Policy and RBAC] -.-> Hub
+    Policy -.-> Prod
+```
+- Segmented networks with controlled routing and access.
+- Private connectivity for supported PaaS services.
+- Reusable IaC and centralized governance controls.
+03 — Enterprise CI/CD & DevSecOps Automation
+Azure Pipelines · GitHub Actions · Jenkins · Harness · SonarQube · Trivy
 
----
+Pull request → Validate → Build & test → SAST / SCA / IaC scan → SBOM & image scan → Publish artifact → Approval → Deploy → Monitor
+- Reusable templates, service connections and environment approval gates.
+- OIDC-based authentication where supported; Key Vault for necessary secrets.
+- Artifact management, release verification and rollback planning.
+Browse public repositories →
+💼 Professional Experience
+NCC Limited — DevOps Engineer
+March 2023 – July 2026
+- Automated Azure infrastructure with Terraform, Bicep, ARM Templates and reusable modules.
+- Built multi-stage CI/CD pipelines, including testing, security gates, artifact publishing and release approvals.
+- Managed production AKS workloads, Helm releases, Argo CD, autoscaling and cluster troubleshooting.
+- Implemented cloud identity controls, DevSecOps scanning, secure network architecture and observability.
+- Supported platform standardization, production incidents, cost optimization and AI-assisted engineering.
+Volantis Ventures — Azure Cloud Engineer
+January 2020 – February 2023
+- Provisioned multi-environment Azure infrastructure using Terraform, Bicep and ARM Templates.
+- Managed Azure networking, identity, compute, storage and PaaS services.
+- Implemented Azure Policy, monitoring, alerting and resource optimization.
+- Supported production troubleshooting, RCA and corrective actions.
+Reliable Industries — Network Engineer
+February 2016 – December 2019
+- Managed LAN/WAN infrastructure, routers, switches and firewalls.
+- Configured VLANs, routing, switching and network security.
+- Troubleshot TCP/IP, DNS, DHCP and VPN connectivity.
+- Supported network monitoring, incident resolution and documentation.
+📊 Key Achievements & Impact
+Selected outcomes reported in my resume:
+Delivery area	Reported outcome
+CI/CD automation	15+ multi-stage pipelines
+Application delivery	8+ containerized microservices on AKS
+Deployment efficiency	35% faster deployment cycles; 50% less manual release effort
+Cloud cost optimization	20% infrastructure cost reduction
+Infrastructure standardization	30% improvement in deployment consistency
+Production reliability	Supported 99.9% uptime SLA
 
-## 📈 GitHub Activity
+
+🎓 Certifications
 
 
+
+
+Certification	Organization
+AZ-104 — Azure Administrator Associate	Microsoft
+AZ-900 — Azure Fundamentals	Microsoft
+AI-103 — Azure AI Apps and Agents Developer Associate	Microsoft
+RHCSA — Red Hat Certified System Administrator	Red Hat
+
+
+🎓 Education
+- Bachelor of Commerce — Vinoba Bhave University, 2014
+- Hardware & Networking — Jetking Institute, 2015
+🤖 AI & MLOps
+Additional knowledge and ongoing exploration
+- Azure Machine Learning, MLflow, ML pipelines and model monitoring.
+- Docker-based ML model packaging, Kubernetes deployment and GitOps-based model releases.
+- Agentic AI, LLM application deployment and AIOps concepts.
+- GitHub Copilot, Claude and ChatGPT for engineering assistance, troubleshooting and documentation.
+📈 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ranjeet-112&theme=github-compact&hide_border=true" alt="GitHub Activity" />
-</p>
-
----
-
-## 🤝 Let's Connect
-
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/ranjeet-singh-42508b158/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://github.com/ranjeet-112"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-</p>
-
----
-
-### ⚡ *Automate • Secure • Deploy • Monitor*
-
-**Thanks for visiting my GitHub profile! 🚀**
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ranjeet-112&theme=github-compact&hide_border=true" alt="GitHub contribution activity" />
+</p>🤝 Connect
+LinkedIn · GitHub · Repositories
+<p align="center"><strong>Automate · Secure · Deploy · Observe · Improve</strong></p>
