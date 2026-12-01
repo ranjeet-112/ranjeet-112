@@ -171,9 +171,13 @@ Additional knowledge and ongoing exploration
 - Docker-based ML model packaging, Kubernetes deployment and GitOps-based model releases.
 - Agentic AI, LLM application deployment and AIOps concepts.
 - GitHub Copilot, Claude and ChatGPT for engineering assistance, troubleshooting and documentation.
-📈 GitHub Activity
+📈 GitHub Contribution Activity
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ranjeet-112&theme=github-compact&hide_border=true" alt="GitHub contribution activity" />
+  <a href="https://github.com/ranjeet-112#js-contribution-activity">
+    <img src="https://ghchart.rshah.org/0078D4/ranjeet-112" width="100%" alt="GitHub contribution calendar" />
+  </a>
+</p><p align="center">
+  <a href="https://github.com/ranjeet-112#js-contribution-activity">View live contribution activity on GitHub</a>
 </p>🤝 Connect
 LinkedIn · GitHub · Repositories
 <p align="center"><strong>Automate · Secure · Deploy · Observe · Improve</strong></p>
